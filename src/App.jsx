@@ -442,9 +442,11 @@ export default function App() {
       <aside className="w-full md:w-64 bg-white border-b md:border-b-0 md:border-r border-pink-200 p-4 flex flex-col justify-between">
         <div>
           <div className="flex items-center gap-3 px-2 mb-6">
-            <div className="w-10 h-10 rounded-xl bg-[#881337] text-white flex items-center justify-center font-bold shadow-sm">
-              C
-            </div>
+            <img
+              src="/logo.png"
+              alt="Logo Cuchary"
+              className="w-10 h-10 rounded-xl object-cover border border-pink-200 shadow-sm"
+            />
             <div>
               <h2 className="font-bold text-[#7f1d1d] leading-tight">Cuchary</h2>
               <p className="text-xs text-rose-700/70">Negocio Virtual</p>
